@@ -1,0 +1,96 @@
+@import url('http://fonts.cdnfonts.com/css/lilly');
+.App{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+ 
+  padding-top: 10px;
+  background-color: black;
+  border: 5px solid rgb(115, 212, 35);
+  border-radius: 20px;
+  margin: 30px;
+  padding: 5px;
+
+}
+h1{
+ 
+  font-family: 'Lilly', sans-serif;
+  font-size: 50px;
+  color: rgb(180, 130, 238);
+}
+.gen input{
+
+height: 40px;
+  width: 120px;
+  height: 30px;
+  width: 250px;
+  font-size: 20px;
+  border-radius: 10px;
+  padding-left: 10px;
+}
+button{
+
+  margin: 10px;
+  position: relative;
+  height: 35px;
+  width: 120px;
+  top: 6px;
+  font-size: 18px;
+  border: none;
+  color: whitesmoke;
+  background-color: rgb(108, 193, 224);
+  /* box-shadow: 2px 2px 2px rgb(129, 217, 225); */
+  cursor: pointer;
+  
+
+} 
+button:hover {
+ 
+  background-color: aliceblue;
+  color: aqua;
+}
+button:active{
+  box-shadow: none;
+ 
+}
+.extra{
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-around;
+
+ gap:-10px
+
+}
+.output-box{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+}
+h5 {
+   position: relative;
+  font-size: 15px;
+  color: rgb(180, 130, 238);
+  align-self: center;
+  align-content: center;
+  align-items: center;
+}
+/* img {
+ 
+  height: 320px;
+  width: 320px;
+} */
+.col_pic{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 20px;
+  margin-left: 9px;
+}
+.dimen {
+   margin-left: 9px;
+  display: flex;
+  justify-content: center;
+  align-items: center;}
